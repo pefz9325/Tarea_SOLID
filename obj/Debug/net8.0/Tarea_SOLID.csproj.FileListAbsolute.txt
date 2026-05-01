@@ -1,0 +1,5 @@
+C:\Users\Owner\source\repos\Tarea_SOLID\obj\Debug\net8.0\Tarea_SOLID.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\source\repos\Tarea_SOLID\obj\Debug\net8.0\Tarea_SOLID.AssemblyInfoInputs.cache
+C:\Users\Owner\source\repos\Tarea_SOLID\obj\Debug\net8.0\Tarea_SOLID.AssemblyInfo.cs
+C:\Users\Owner\source\repos\Tarea_SOLID\obj\Debug\net8.0\Tarea_SOLID.csproj.CoreCompileInputs.cache
+C:\Users\Owner\source\repos\Tarea_SOLID\obj\Debug\net8.0\Tarea_SOLID.sourcelink.json

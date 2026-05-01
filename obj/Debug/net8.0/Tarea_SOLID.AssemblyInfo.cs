@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tarea_SOLID")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a625b6b66fff5151f6ab4fdc02a8edd621dc308f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tarea_SOLID")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tarea_SOLID")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
